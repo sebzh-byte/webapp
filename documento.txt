@@ -1,0 +1,25 @@
+sebzh-byte
+253694@it2id.upchiapas.edu.mx
+
+//////////
+
+echo "# webapp" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/sebzh-byte/webapp.git
+git push -u origin main
+
+//////////
+
+git remote add origin https://github.com/sebzh-byte/webapp.git
+git branch -M main
+git push -u origin main
+
+////////
+
+comandos:
+
+pwd
+cd
